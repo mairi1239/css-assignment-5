@@ -1,0 +1,41 @@
+/* Navigation Bar */
+.navbar {
+    background-color: #333;
+    padding: 10px 0;
+    text-align: center;
+}
+
+.navbar ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    gap: 20px;
+    padding-left: 20px;
+  
+}
+
+.navbar ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+   
+}
+
+/* Content Section */
+.content {
+    background-color: #eee;
+    padding: 30px 20px;
+    text-align: center;
+}
+
+.content h1 {
+    color: #000;
+    margin-bottom: 5px;
+
+}
+
+.content p {
+    color: #555;
+    font-size: 14px;
+}
